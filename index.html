@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>dictionary search</title>
+
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <span class="brand-name">dictionary</span>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="hero">
+        <h1>search a word</h1>
+        <p class="subtitle">look up definitions using the merriam-webster dictionary api.</p>
+
+        <div class="search">
+          <input id="termInput" type="text" autocomplete="off" />
+          <button id="searchBtn" type="button">search</button>
+        </div>
+
+        <div id="result" class="result" aria-live="polite"></div>
+      </section>
+    </main>
+  </body>
+</html>
